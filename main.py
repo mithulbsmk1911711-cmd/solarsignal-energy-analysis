@@ -74,6 +74,9 @@ def create_chart(records, output_path):
     plt.show()
 
 
+
+
+
 def main():
     project_folder = Path(
         r"D:\Trio Code\Python 1\SolarSignal Project V1"
